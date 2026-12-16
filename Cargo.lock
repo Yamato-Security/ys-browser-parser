@@ -442,7 +442,7 @@ dependencies = [
 
 [[package]]
 name = "ys-browser-parser"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "proptest",
  "sootmark-common",
@@ -453,7 +453,7 @@ dependencies = [
 
 [[package]]
 name = "ys-browser-parser-plist"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "proptest",
  "sootmark-common",
@@ -461,7 +461,7 @@ dependencies = [
 
 [[package]]
 name = "ys-browser-parser-sqlite"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "proptest",
 ]
@@ -469,4 +469,4 @@ dependencies = [
 [[package]]
 name = "ys-srum-parser-ese"
 version = "1.0.0"
-source = "git+https://github.com/Yamato-Security/ys-srum-parser#a4eb8ca685dd6a86752e0e4601135bd43966278d"
+source = "git+https://github.com/Yamato-Security/ys-srum-parser?tag=v1.0.0#b9bed2aefaf5577e090417720ad6bb25bd90cc8c"

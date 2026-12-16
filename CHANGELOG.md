@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 - 2026-12-16
+
+### Changed
+- `ys-browser-parser` depends on the v1.0.0 release of ys-srum-parser's ESE reader
+  (`tag = "v1.0.0"`) instead of its main branch, so a project can pin both crates to releases and
+  build the reader once. All three crates are version 1.0.1. (@YamatoSecurity)
+
 ## 1.0.0 - 2026-12-16
 
 First version of Yamato Security's fork, of three crates: sootmark-browser 0.7.0 (Sootmark/browser
