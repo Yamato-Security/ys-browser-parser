@@ -1,6 +1,6 @@
 [package]
 name = "ys-browser-parser-plist"
-version = "1.0.0"
+version = "1.0.1"
 authors = ["Florian Amette", "Zach Mathis (@yamatosecurity)"]
 # Yamato Security's fork of the upstream crate (https://github.com/Sootmark/plist): not published
 # under the upstream name.

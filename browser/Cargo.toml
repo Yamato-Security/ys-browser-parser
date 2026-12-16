@@ -1,6 +1,6 @@
 [package]
 name = "ys-browser-parser"
-version = "1.0.0"
+version = "1.0.1"
 authors = ["Florian Amette", "Zach Mathis (@yamatosecurity)"]
 # Yamato Security's fork of the upstream crate (https://github.com/Sootmark/browser): not published
 # under the upstream name.
@@ -20,7 +20,7 @@ name = "browser"
 [dependencies]
 common = { package = "sootmark-common", version = "0.3.7" }
 # The ESE reader of ys-srum-parser (Yamato Security's fork of Sootmark/ese), for WebCacheV01.dat.
-ese = { package = "ys-srum-parser-ese", git = "https://github.com/Yamato-Security/ys-srum-parser", version = "1.0" }
+ese = { package = "ys-srum-parser-ese", git = "https://github.com/Yamato-Security/ys-srum-parser", tag = "v1.0.0", version = "1.0" }
 plist = { package = "ys-browser-parser-plist", path = "../plist", version = "1.0" }
 sqlite = { package = "ys-browser-parser-sqlite", path = "../sqlite", version = "1.0" }
 
